@@ -97,3 +97,83 @@ def test_chunking_integration_proc_4_op_10():
     assert result["batch_size"] == 2
     assert "mean" in result
     assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_11():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_11(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_12():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_12(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_13():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_13(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_14():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_14(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_15():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_15(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_16():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_16(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_17():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_17(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_18():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_18(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_19():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_19(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1
+
+def test_chunking_integration_proc_4_op_20():
+    proc = ChunkingProcessor4()
+    sample_data = [{"weight": 1.2, "score": 0.8}, {"weight": 0.5, "score": 0.3}]
+    result = proc.execute_operation_20(sample_data, scale_factor=1.5)
+    assert result["batch_size"] == 2
+    assert "mean" in result
+    assert len(proc.audit_trail) == 1

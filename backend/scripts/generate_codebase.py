@@ -196,14 +196,14 @@ def main() -> None:
 
     for idx, domain in enumerate(domains, 1):
         print(f"[{idx}/{len(domains)}] Generating domain: {domain}...")
-        # 16 production files per domain
-        generate_domain(domain, num_files=16, num_operations=10)
-        # 8 unit test files
-        generate_tests_for_domain(domain, test_category="unit", num_files=8, num_operations=10)
-        # 4 integration test files
-        generate_tests_for_domain(domain, test_category="integration", num_files=4, num_operations=10)
-        # 3 api test files
-        generate_tests_for_domain(domain, test_category="api", num_files=3, num_operations=10)
+        # 25 production files per domain
+        generate_domain(domain, num_files=25, num_operations=20)
+        # 12 unit test files
+        generate_tests_for_domain(domain, test_category="unit", num_files=12, num_operations=20)
+        # 6 integration test files
+        generate_tests_for_domain(domain, test_category="integration", num_files=6, num_operations=20)
+        # 4 api test files
+        generate_tests_for_domain(domain, test_category="api", num_files=4, num_operations=20)
 
     print("Generation complete!")
 

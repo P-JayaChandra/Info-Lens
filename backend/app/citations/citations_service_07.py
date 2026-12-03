@@ -311,6 +311,276 @@ class CitationsProcessor7:
         self.audit_trail.append(summary)
         return summary
 
+    def execute_operation_11(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_11_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_12(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_12_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_13(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_13_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_14(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_14_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_15(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_15_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_16(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_16_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_17(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_17_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_18(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_18_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_19(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_19_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
+    def execute_operation_20(self, items: List[Dict[str, Any]], scale_factor: float = 1.0) -> Dict[str, Any]:
+        op_id = f"op_20_{uuid.uuid4().hex[:8]}"
+        results: List[Dict[str, Any]] = []
+        accumulator = 0.0
+        for idx, item in enumerate(items):
+            weight = float(item.get("weight", 1.0))
+            raw_val = float(item.get("score", 0.5))
+            transformed = math.sqrt(max(0.0001, raw_val)) * scale_factor * weight
+            normalized = 1.0 / (1.0 + math.exp(-transformed))
+            accumulator += normalized
+            results.append({
+                "index": idx,
+                "raw_val": raw_val,
+                "normalized": round(normalized, 6),
+                "is_significant": normalized > self.config.threshold,
+            })
+        self.processed_count += len(items)
+        summary = {
+            "operation_id": op_id,
+            "batch_size": len(items),
+            "accumulator": accumulator,
+            "mean": accumulator / max(1, len(items)),
+            "results": results,
+        }
+        self.audit_trail.append(summary)
+        return summary
+
     def reset_stats(self) -> None:
         self.processed_count = 0
         self.error_count = 0
