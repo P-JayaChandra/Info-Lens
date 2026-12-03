@@ -48,3 +48,9 @@
 - **`app/rag/`**: Source-grounded retrieval-augmented generation, citation extraction, hallucination mitigation.
 - **`app/chat/`**: Multi-turn dialogue, streaming responses, context memory, session management.
 - **`app/quiz/` & `app/study/`**: Automated assessment generation, scoring, flashcard management, exam paper synthesis.
+
+## Versioned API v1 & AI Engine Integration
+
+- **29 Domain v1 Routers** mounted under `/api/v1/<domain>` via `app/api/v1/router.py` and `app/api/v1/endpoints/_domain_factory.py`
+- **Unified AI Engine** integrated under `ai_engine/` (document extraction, chunking, embeddings, hybrid retrieval, RAG citations, study generators)
+- **Router Test Suite** verified under `backend/tests/api_v1/`
